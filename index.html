@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TendonAI · 腱鞘炎智能护腕 — Android 与 Windows 客户端</title>
+  <meta name="description" content="TendonAI 腱鞘炎智能护腕：双 MPU6050 姿态监测、AI 健康建议与导诊、云端科普、医患问诊与理疗闭环。提供 Android App 与 Windows 桌面端下载。">
+  <meta name="theme-color" content="#1B4B3A">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="TendonAI 首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M7 27c3-8 7-13 12-13 4 0 5 3 8 3 2.5 0 4-1.5 5-4" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><circle cx="9" cy="25" r="2.8" fill="currentColor" opacity=".55"/><circle cx="32" cy="13" r="2.8" fill="currentColor" opacity=".55"/></svg>
+        </span>
+        <span class="brand-text"><b>TendonAI</b><small>腱鞘炎智能护腕</small></span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#features">核心能力</a>
+        <a href="#download">软件下载</a>
+        <a href="#architecture">系统架构</a>
+        <a href="#quickstart">快速开始</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost btn-sm" id="navGithub" href="https://github.com/Amyhappy132/For_Tendon" target="_blank" rel="noopener noreferrer">GitHub 源码</a>
+        <a class="btn btn-primary btn-sm" href="#download">立即下载</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="展开菜单" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="navMenu" aria-label="移动端导航" hidden>
+      <a href="#features">核心能力</a>
+      <a href="#download">软件下载</a>
+      <a href="#architecture">系统架构</a>
+      <a href="#quickstart">快速开始</a>
+      <a href="#faq">常见问题</a>
+      <a href="https://github.com/Amyhappy132/For_Tendon" target="_blank" rel="noopener noreferrer">GitHub 源码</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="dot"></span> 可穿戴监测 · 双端协同 · 开源实现</div>
+          <h1>让腕关节负荷<br><em>看得见、管得住</em></h1>
+          <p class="lead">TendonAI 是一套面向腱鞘炎预防与康复的原型系统：双 MPU6050 腕带以 50Hz 回传前臂姿态，Android App 与 Windows 桌面端实时分析负荷、给出 AI 建议，并连接医生工作台与云端科普内容。</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="#downloadAndroid">下载 Android 版</a>
+            <a class="btn btn-outline btn-lg" href="#downloadWindows">下载 Windows 版</a>
+          </div>
+          <ul class="hero-meta">
+            <li>Android 8.0+</li>
+            <li>Windows 10 / 11</li>
+            <li>50Hz BLE 姿态采集</li>
+            <li>GitHub Releases 分发</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-label="产品界面示意">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="phone-top"><b>腱鞘炎 APP</b><span>今日监测</span></div>
+              <div class="phone-ring">
+                <div class="ring">
+                  <div class="ring-inner"><strong>42°</strong><small>当前屈伸角</small></div>
+                </div>
+              </div>
+              <div class="phone-stats">
+                <div><b>38</b><span>负荷指数</span></div>
+                <div><b>126</b><span>往复次数</span></div>
+                <div><b>2.4h</b><span>佩戴时长</span></div>
+              </div>
+              <div class="phone-advice">
+                <div class="advice-head"><span class="spark"></span> AI 健康建议</div>
+                <p>屈曲+尺偏复合暴露偏高，建议每 45 分钟放松 3 分钟，保持手腕中立位。</p>
+              </div>
+              <div class="phone-tabs"><span class="on">首页</span><span>理疗</span><span>手环</span><span>科普</span><span>我的</span></div>
+            </div>
+          </div>
+          <div class="console-card">
+            <div class="console-top"><span class="console-dots"><i></i><i></i><i></i></span> Wrist Guard Console</div>
+            <div class="console-body">
+              <div class="console-side"><span class="active">总览</span><span>患者咨询</span><span>风险预警</span><span>科普管理</span></div>
+              <div class="console-main">
+                <div class="console-kpis"><div><b>24</b><small>在管患者</small></div><div><b>3</b><small>待处理告警</small></div></div>
+                <div class="console-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="console-note">医生端 / 管理端 · 云端科普在线维护</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Core capabilities</span>
+          <h2>从姿态采集到干预闭环，一条链路打通</h2>
+          <p>硬件、移动端、后端与桌面控制台在同一个仓库里协同，所有协议与数据格式均可追溯。</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">01</div>
+            <h3>双 IMU 实时姿态</h3>
+            <p>两片 MPU6050 以 100Hz 融合、50Hz 经 BLE 回传屈伸角、尺桡偏与俯仰；APP 补算角速度、往复周期、高频微颤与数据质量分。</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">02</div>
+            <h3>AI 建议与导诊</h3>
+            <p>基于真实腕带指标生成首页建议，支持远端 Ollama 模型与服务端代理；网络异常时自动降级到本地规则与检索式导诊。</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">03</div>
+            <h3>可更新的云端科普</h3>
+            <p>视频与文章存 MySQL，管理端在线增删改并支持增量下发；App 本地缓存、断网回落内置内容，视频支持进度拖动与来源署名。</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">04</div>
+            <h3>医患问诊与工作台</h3>
+            <p>患者选择医生提问、增量轮询回复；医生工作台与运营中心查看在管患者、风险告警及咨询消息，运营端统一维护科普内容。</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">05</div>
+            <h3>理疗与设备诊断</h3>
+            <p>NTC + PID 加热、姿势提醒与振动干预，状态帧回传事件码、电量与 I2C 故障计数；内置蓝牙链路诊断，快速定位订阅与丢帧问题。</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">06</div>
+            <h3>Windows 桌面三件套</h3>
+            <p>患者端负责局域网主机与视觉/腕带监测，医生端与管理端基于 Electron 31 免安装绿色包，可直连主机查看数据并管理 API Key。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section class="section section-alt" id="download">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Downloads</span>
+          <h2>选择你的平台</h2>
+          <p>安装包统一由 GitHub Releases 分发。页面会自动读取最新 Release 的附件，也可以直接进入 Releases 页面选择历史版本。</p>
+        </div>
+
+        <div class="release-bar" id="releaseBar" role="status" aria-live="polite">
+          <span class="release-dot" id="releaseDot"></span>
+          <span id="releaseStatus">正在读取 GitHub 最新版本信息…</span>
+          <a class="link-arrow" id="releaseAll" href="https://github.com/Amyhappy132/For_Tendon/releases" target="_blank" rel="noopener noreferrer">全部 Releases →</a>
+        </div>
+
+        <div class="download-grid">
+          <!-- Android -->
+          <article class="download-card" id="downloadAndroid">
+            <div class="download-card-head">
+              <div class="platform-icon android" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none"><rect x="7" y="11" width="18" height="15" rx="4" stroke="currentColor" stroke-width="2"/><path d="M10 11l-2-4M22 11l2-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12.5" cy="18" r="1.4" fill="currentColor"/><circle cx="19.5" cy="18" r="1.4" fill="currentColor"/></svg>
+              </div>
+              <div>
+                <span class="tag">移动端</span>
+                <h3>腱鞘炎 APP · Android</h3>
+              </div>
+            </div>
+            <p class="download-desc">腕带实时连接、首页 AI 建议、理疗控制、科普分屏与 AI/人工问诊，离线也有内置科普与本地导诊兜底。</p>
+            <dl class="spec-list">
+              <div><dt>当前版本</dt><dd>v2.0</dd></div>
+              <div><dt>系统要求</dt><dd>Android 8.0+（API 26）</dd></div>
+              <div><dt>安装包</dt><dd>.apk · 直接安装</dd></div>
+              <div><dt>包名</dt><dd>com.example.tendonai</dd></div>
+            </dl>
+            <ul class="check-list">
+              <li>50Hz BLE 姿态与链路诊断</li>
+              <li>AI 思考状态与云端科普缓存</li>
+              <li>账号登录、 consent 授权与资料同步</li>
+            </ul>
+            <a class="btn btn-primary btn-block" id="androidDownload" href="https://github.com/Amyhappy132/For_Tendon/releases" target="_blank" rel="noopener noreferrer">前往 Releases 下载 APK</a>
+            <p class="asset-meta" id="androidAsset">尚未检测到 APK 附件，可先在 Releases 页面获取或自行构建。</p>
+          </article>
+
+          <!-- Windows -->
+          <article class="download-card" id="downloadWindows">
+            <div class="download-card-head">
+              <div class="platform-icon windows" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none"><path d="M4 7l11-1.5V15H4V7zm13-1.7L28 4v11H17V5.3zM4 16.5h11V26L4 24.5v-8zm13 0h11V28l-11-1.5V16.5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <span class="tag tag-blue">桌面端</span>
+                <h3>Wrist Guard · Windows</h3>
+              </div>
+            </div>
+            <p class="download-desc">患者端 / 医生端 / 管理端三件套。免安装绿色目录，支持局域网主机与配对码发现，管理端内置主机并带管理员 API Key 面板。</p>
+            <dl class="spec-list">
+              <div><dt>版本</dt><dd>v1.0.0</dd></div>
+              <div><dt>系统要求</dt><dd>Windows 10 / 11（64 位）</dd></div>
+              <div><dt>形态</dt><dd>.zip / .exe · 免安装</dd></div>
+              <div><dt>技术栈</dt><dd>Python 3.13 · Electron 31</dd></div>
+            </dl>
+            <ul class="check-list">
+              <li>患者端：本机监测服务 + 视觉/腕带分析</li>
+              <li>医生端：只读查看在管患者与告警</li>
+              <li>管理端：局域网主机 + 密钥与账号管理</li>
+            </ul>
+            <div class="app-icons">
+              <span><img src="/assets/images/icon-doctor.png" alt="医生端图标"> 医生端</span>
+              <span><img src="/assets/images/icon-admin.png" alt="管理端图标"> 管理端</span>
+            </div>
+            <a class="btn btn-primary btn-block" id="windowsDownload" href="https://github.com/Amyhappy132/For_Tendon/releases" target="_blank" rel="noopener noreferrer">前往 Releases 下载 Windows 包</a>
+            <p class="asset-meta" id="windowsAsset">尚未检测到 Windows 附件，可先在 Releases 页面获取或按仓库说明打包。</p>
+            <div class="win-slots" id="winSlots" hidden></div>
+          </article>
+        </div>
+
+        <p class="download-footnote">提示：若某个平台暂未上传正式附件，按钮会自动跳转到 Releases 总页；也可按仓库 README 从源码构建。发布者请按 <a href="https://github.com/Amyhappy132/For_Tendon/releases" target="_blank" rel="noopener noreferrer">发布规范</a> 命名附件（Android 包含 <code>.apk</code>，Windows 包含 <code>.zip</code> 或 <code>.exe</code>）。</p>
+      </div>
+    </section>
+
+    <!-- Architecture -->
+    <section class="section" id="architecture">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">How it fits together</span>
+          <h2>端到端系统架构</h2>
+          <p>同一套 API 同时服务 Android、医院网页与 Windows 桌面端；服务端可运行在内存演示模式，也可接入 MySQL。</p>
+        </div>
+        <div class="flow">
+          <div class="flow-node"><span>01</span><b>ESP32-C3 腕带</b><small>双 MPU6050 · 50Hz BLE<br>NTC 加热 · 振动提醒</small></div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-node"><span>02</span><b>Android / Windows 客户端</b><small>BLE 解析 · 特征计算<br>本地缓存与离线兜底</small></div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-node"><span>03</span><b>Java 17 后端</b><small>鉴权 · 问诊 · AI 代理<br>科普 CRUD · 看板</small></div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-node"><span>04</span><b>MySQL + Ollama</b><small>业务与内容表<br>远端 deepseek-r1:7b</small></div>
+        </div>
+        <div class="arch-notes">
+          <div><h4>Android 端</h4><p>Java + ViewBinding，minSdk 26；BLE 数据经 MetricsStore 分发到各页面，DeviceReporter 以离线 outbox 批量上报。</p></div>
+          <div><h4>Windows 端</h4><p>患者端内置本机 HTTP 服务与局域网发现；医生端 / 管理端通过 Electron + preload 安全桥接访问主机接口。</p></div>
+          <div><h4>医护网页</h4><p>后端自带 <code>/login</code>、<code>/doctor</code>、<code>/operation</code> 三个页面，云端内容管理也在运营端完成。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick start -->
+    <section class="section section-alt" id="quickstart">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Get started</span>
+          <h2>三步跑起来</h2>
+          <p>只需要一台 Android 手机与一台运行后端的电脑；Windows 桌面端可按局域网方式独立部署。</p>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="step-num">1</span><h3>安装客户端</h3><p>下载 APK 到手机并允许安装；Windows 端解压 zip 后直接运行对应 exe，无需安装程序。</p></div>
+          <div class="step"><span class="step-num">2</span><h3>启动后端演示模式</h3><p>克隆仓库后进入 <code>server</code> 目录双击 <code>start.bat</code>，打开 <code>http://localhost:8080/login</code>。</p>
+            <div class="code-row"><code id="demoCmd">start.bat</code><button type="button" class="copy-btn" id="copyCmd" data-copy="start.bat">复制</button></div>
+          </div>
+          <div class="step"><span class="step-num">3</span><h3>连接腕带并登录</h3><p>在 App「手环」页配对腕带，在「我的」页登录演示账号，即可看到真实数据驱动的 AI 建议与科普。</p></div>
+        </div>
+        <div class="callout">
+          <b>安全提示：</b>演示账号仅用于本地体验（<code>admin / admin123</code>、<code>patient@tendonai.cn / 123456</code>）。正式部署 MySQL 时请复制 <code>config.example.properties</code> 为 <code>config.properties</code>，设置独立强口令且不要提交该文件。
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <span class="kicker">FAQ</span>
+          <h2>常见问题</h2>
+          <p>关于设备、安装与数据的快速说明。更多细节见仓库 README 与硬件文档。</p>
+          <a class="btn btn-outline" id="docsLink" href="https://github.com/Amyhappy132/For_Tendon#readme" target="_blank" rel="noopener noreferrer">阅读完整文档 →</a>
+        </div>
+        <div class="faq-list">
+          <details open><summary>没有腕带硬件，可以试用软件吗？</summary><p>可以。后端提供内存演示模式，医护网页、科普与账号体系可直接体验；App 的科普与本地导诊也能离线运行，只是没有实时姿态波形。</p></details>
+          <details><summary>Android 版支持哪些系统版本？</summary><p>minSdk 26，即 Android 8.0 及以上；BLE 扫描与连接需要位置权限与蓝牙开关。</p></details>
+          <details><summary>Windows 版需要额外安装运行环境吗？</summary><p>按发布包说明解压即可运行绿色版；若要从源码打包，需要 Python 3.13 与 Node 20 + Electron 31，具体步骤见 <code>pc/README.md</code>。</p></details>
+          <details><summary>AI 模型密钥会下发到客户端吗？</summary><p>不会。远端 Ollama / DeepSeek 的调用统一放在 Java 后端或局域网主机，App 只持有登录会话 token。</p></details>
+          <details><summary>下载按钮打不开或提示 404？</summary><p>说明当前 Release 尚未上传对应平台的附件。点击「全部 Releases」查看已有版本，或按 README 自行构建；问题可在 GitHub Issues 反馈。</p></details>
+          <details><summary>它是医疗器械吗？</summary><p>不是。TendonAI 是开源原型与研究演示项目，所有建议与内容仅供参考，不能替代医生诊断；疼痛持续或加重请及时就医。</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">TendonAI · 腱鞘炎智能护腕</div>
+        <p>双 MPU6050 腕带 + Android + Windows + Java 后端的一体化开源原型。</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Amyhappy132/For_Tendon" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+        <a href="https://github.com/Amyhappy132/For_Tendon/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="https://github.com/Amyhappy132/For_Tendon/issues" target="_blank" rel="noopener noreferrer">问题反馈</a>
+        <a href="#top">回到顶部 ↑</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>原型演示项目 · 内容仅供参考，不替代医疗诊断</span>
+      <span>站点静态托管于 Cloudflare Pages · 安装包分发自 GitHub Releases</span>
+    </div>
+  </footer>
+
+  <script src="/assets/config.js"></script>
+  <script src="/assets/app.js"></script>
+</body>
+</html>
